@@ -1,6 +1,6 @@
 ### AppDynamics Beginner Guide
 
-This guide outlines key concepts and functionalities in AppDynamics for monitoring and managing applications. Below is a structured overview of its features and configurations.
+- _This guide outlines key concepts and functionalities in AppDynamics for monitoring and managing applications. Below is a structured overview of its features and configurations._
 ---
 #### 1. Agent and Controller
 - **Agent** sends performance data to the **Controller** for analysis and visualization.
